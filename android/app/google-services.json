@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "199157437783",
+    "project_id": "mealrecipes-6f6db",
+    "storage_bucket": "mealrecipes-6f6db.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:199157437783:android:b36bf19ae215e9d8331a12",
+        "android_client_info": {
+          "package_name": "com.example.meal_recipes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB38tLfw8fM_6stMCbASP0Vw6Dn_hnFvUs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
