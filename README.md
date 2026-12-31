@@ -1,17 +1,20 @@
-# meal_recipes
 
-A new Flutter project.
+## Screenshots
 
-## Getting Started
+### Main Categories
+![Main Categories](screenshots/glavni_kategorii.jpg)
 
-This project is a starting point for a Flutter application.
+### Category Selection
+![Category Selection](screenshots/izbiranje_kategorija.jpg)
 
-A few resources to get you started if this is your first Flutter project:
+### Selected Category
+![Selected Category](screenshots/izberena_kategorija.jpg)
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+### Daily Notification
+![Daily Notification](screenshots/izbor_notifikacija.jpg)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### Favorites
+![Favorites](screenshots/lista_omileni.jpg)
+
+### Recipe of the Day
+![Recipe of the Day](screenshots/recept_na_denot.jpg)
